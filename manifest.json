@@ -2,7 +2,7 @@
   "name": "Bazar de Ventas - Inventario",
   "short_name": "Bazar",
   "description": "Gestion de inventario para bazar de ventas",
-  "start_url": "index.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0f172a",
