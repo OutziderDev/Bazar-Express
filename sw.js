@@ -1,5 +1,8 @@
-const CACHE_NAME = 'bazar-v3';
+const CACHE_NAME = 'bazar-v4';
+
+// Detecta la ruta base automática (ej: /gestor-de-inventario/)
 const BASE = self.location.pathname.replace(/\/sw\.js$/, '/');
+
 const ASSETS = [
   BASE,
   BASE + 'index.html',
@@ -37,22 +40,19 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
-  if (e.request.mode === 'navigate') {
-    e.respondWith(
-      caches.match(e.request).then(cached => {
-        if (cached) return cached;
-        return fetch(e.request).then(response => {
-          if (response.ok) {
-            const clone = response.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put(e.request, clone));
-          }
-          return response;
-        }).catch(() => caches.match(BASE + 'index.html'));
-      })
-    );
-    return;
-  }
+  // Estrategia: Cache First (si existe en cache, lo sirve offline inmediatamente)
   e.respondWith(
-    caches.match(e.request).then(cached => cached || fetch(e.request))
+    caches.match(e.request).then(cachedResponse => {
+      if (cachedResponse) {
+        return cachedResponse;
+      }
+
+      // Fallback para navegación si no encuentra coincidencia exacta
+      if (e.request.mode === 'navigate') {
+        return caches.match(BASE + 'index.html');
+      }
+
+      return fetch(e.request);
+    })
   );
 });
