@@ -1,27 +1,25 @@
-# Bazar de Ventas - Inventario
+# Bazar Express
+![Screenshot](./og-image.jpg)
 
-<!-- Agregar screenshot de la app aqui -->
-<!-- ![Screenshot](./screenshot.png) -->
+Gestiona tus inventarios para bazares de ventas. PWA offline-first instalable desde el navegador, pensada para uso en ferias, bazares y eventos donde la conectividad puede ser inestable.
 
-Gestion de inventario para bazar de ventas. PWA offline-first instalable desde el navegador, pensada para uso en ferias y eventos donde la conectividad puede ser inestable.
-
-**[Ver app en vivo](https://outziderdev.github.io/gestor-de-inventario/)**
+**[Ver app en vivo](https://outziderdev.github.io/Bazar-Express/)**
 
 ## Caracteristicas
 
-- **PWA instalable** - Se puede instalar como app nativa desde el navegador (Android, iOS, desktop)
-- **Offline-first** - Funciona sin conexion gracias al Service Worker y cache de assets
+- **PWA instalable** - Se puede instalar como app nativa desde el navegador. (Android, iOS, desktop)
+- **Offline-first** - Funciona sin conexion gracias al Service Worker y cache de assets.
 - **Inventario** - Agregar, buscar y despachar productos con control de stock
-- **Historial de ventas** - Registro de cada despacho con metodo de cobro (Cash / Yappy)
-- **Resumen** - Totales de ventas, cantidad despachada, y desglose por metodo de pago
-- **Nueva feria** - Reset completo del inventario y historial para empezar de cero
-- **Dark theme** - Interfaz oscura con acentos sky-blue, optimizada para movil
-- **Datos locales** - Todo se almacena en `localStorage`, sin necesidad de backend
+- **Historial de ventas** - Registro de cada despacho con metodo de cobro. (Cash / Yappy)
+- **Resumen** - Totales de ventas, cantidad despachada, y desglose por metodo de pago.
+- **Nueva feria** - Reset completo del inventario y historial para empezar de cero.
+- **Dark theme** - Interfaz oscura optimizada para movil.
+- **Datos locales** - Todo se almacena en `localStorage` (tu movil), sin necesidad de backend (bases de datos)
 
 ## Instalacion local
 
 ```bash
-git clone https://github.com/outziderdev/gestor-de-inventario.git
+git clone https://github.com/outziderdev/Bazar-Express.git
 cd gestor-de-inventario
 npm install
 ```
@@ -29,7 +27,7 @@ npm install
 Para ejecutar en desarrollo:
 
 ```bash
-npx serve .
+npx servor .
 ```
 
 Luego abre `http://localhost:3000` en el navegador.
