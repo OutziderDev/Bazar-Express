@@ -42,8 +42,8 @@ body {
 
 header {
   text-align: center;
-  margin-bottom: 32px;
-  padding: 24px 0;
+  margin-bottom: 24px;
+  padding: 20px 0;
   border-bottom: 1px solid var(--border);
 }
 
@@ -61,6 +61,7 @@ header p {
   color: var(--text-secondary);
   font-size: 0.85rem;
   margin-top: 4px;
+  font-weight: bold;
 }
 
 nav {
@@ -269,7 +270,7 @@ nav a.active {
 
 .stats {
   display: flex;
-  gap: 12px;
+  gap: 8px;
   margin-bottom: 24px;
 }
 
@@ -294,6 +295,7 @@ nav a.active {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-top: 2px;
+  text-wrap: nowrap;
 }
 
 /* Buscador */
@@ -734,9 +736,9 @@ nav a.active {
 }
 
 @media (max-width: 400px) {
-  .stats {
+  /* .stats {
     flex-direction: column;
-  }
+  } */
   .item-right {
     gap: 10px;
   }
