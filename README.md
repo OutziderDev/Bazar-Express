@@ -20,7 +20,7 @@ Gestiona tus inventarios para bazares de ventas. PWA offline-first instalable de
 
 ```bash
 git clone https://github.com/outziderdev/Bazar-Express.git
-cd gestor-de-inventario
+cd Bazar-Express
 npm install
 ```
 
